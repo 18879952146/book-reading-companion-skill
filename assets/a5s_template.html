@@ -75,7 +75,6 @@
     .a5s-page {
       width: 130mm;
       height: 210mm;
-      padding: 10mm 10.5mm 9mm 10.5mm;
       position: relative;
       display: flex;
       flex-direction: column;
@@ -83,6 +82,11 @@
       border-right: 0.35pt dashed #C5C3BC;
       overflow: hidden;
     }
+
+    /* 奇数页（正面 / 右侧页）：左留 19mm 活页打孔边，右留 9mm */
+    .a5s-page.bind-left  { padding: 10mm 9mm 9mm 19mm; }
+    /* 偶数页（背面 / 左侧页）：右留 19mm 活页打孔边，左留 9mm */
+    .a5s-page.bind-right { padding: 10mm 19mm 9mm 9mm; }
 
     .a5s-page + .a5s-page { border-left: none; }
 
@@ -243,10 +247,10 @@
   </style>
 </head>
 <body>
-  <!-- 结构说明：4 张 .a4-sheet（每张内含 .sheet-guide-left + .a5s-spread > 2 个 .a5s-page）
-       Sheet 1: P1 (4个无剧透导读问题 + 4色索引贴) & P2 (20分钟读法 + 2个检查点 + 多本交替 + 一句话复盘模板)
-       Sheet 2: P3 (上半程打卡表 + 3行随记) & P4 (下半程打卡表 + 笔记期 + 3行总结)
-       Sheet 3: P5 (AI三大心法狩猎/费曼/辩论指南与Prompt) & P6 (AI实战演练手写记录页)
-       Sheet 4: P7 (全书阅读地图 · SVG 矢量思维导图) & P8 (我的思维导图手绘区 · 5mm 点阵自由画布) -->
+  <!-- 双面活页拼版说明（2 张 A4 横向 · 短边翻转 = 4 张正反面 A5s 活页）：
+       PDF P1 (A4-1 正面): P1(.bind-left)  | P3(.bind-left)
+       PDF P2 (A4-1 背面): P4(.bind-right) | P2(.bind-right)
+       PDF P3 (A4-2 正面): P5(.bind-left)  | P7(.bind-left)
+       PDF P4 (A4-2 背面): P8(.bind-right) | P6(.bind-right) -->
 </body>
 </html>
