@@ -243,6 +243,17 @@
     .dot-center-sub { font-size: 6.4pt; color: #8A8882; margin-top: 0.4mm; }
     .dot-corner-hint { position: absolute; font-size: 6.5pt; color: #9A9891; background: rgba(255, 255, 255, 0.88); padding: 0.4mm 1.4mm; border-radius: 0.8mm; }
 
+    /* 故事/历史类专属：P7 人物关系图谱容器 & P8 纵向时间线 (Timeline) */
+    .relation-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; margin: 0.6mm 0 1.4mm 0; }
+    .relation-svg { width: 100%; height: auto; display: block; }
+    .timeline-list { position: relative; padding-left: 16mm; display: flex; flex-direction: column; gap: 2.2mm; margin-top: 1mm; }
+    .timeline-list::before { content: ""; position: absolute; left: 13.5mm; top: 1.5mm; bottom: 1.5mm; width: 0.8pt; background: #C5C3BC; }
+    .timeline-item { position: relative; border: 0.5pt solid #E2E0DA; border-radius: 0.9mm; padding: 1.4mm 1.8mm; background: #FCFCFA; }
+    .timeline-item::before { content: ""; position: absolute; left: -3.5mm; top: 2.3mm; width: 2mm; height: 2mm; border-radius: 50%; background: #4A4A45; border: 0.8pt solid #FFFFFF; }
+    .timeline-time { position: absolute; left: -16mm; top: 1.6mm; width: 11.5mm; text-align: right; font-size: 5.9pt; font-weight: 700; color: #5C5A54; line-height: 1.2; }
+    .timeline-title { font-size: 6.6pt; font-weight: 700; color: #1F1F1D; margin-bottom: 0.4mm; }
+    .timeline-desc { font-size: 6.05pt; color: #5E5C56; line-height: 1.32; }
+
     .page-footer { margin-top: auto; padding-top: 2mm; display: flex; justify-content: space-between; font-size: 6.4pt; color: #9A9891; }
   </style>
 </head>
