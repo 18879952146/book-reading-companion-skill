@@ -63,17 +63,17 @@
       pointer-events: none;
     }
 
-    /* 两页 A5s 容器：260mm x 210mm（可按本子宽度调整：如 125mm*2=250mm / 135mm*2=270mm） */
+    /* 两页 110×210mm 容器：220mm x 210mm（左右对称各留 38.5mm 裁切余量，短边翻转正反面重合） */
     .a5s-spread {
-      width: 260mm;
+      width: 220mm;
       height: 210mm;
       display: flex;
       position: relative;
     }
 
-    /* 单页 A5s：130mm x 210mm */
+    /* 单页 110mm x 210mm */
     .a5s-page {
-      width: 130mm;
+      width: 110mm;
       height: 210mm;
       position: relative;
       display: flex;
@@ -83,10 +83,10 @@
       overflow: hidden;
     }
 
-    /* 奇数页（正面 / 右侧页）：左留 19mm 活页打孔边，右留 9mm */
-    .a5s-page.bind-left  { padding: 10mm 9mm 9mm 19mm; }
-    /* 偶数页（背面 / 左侧页）：右留 19mm 活页打孔边，左留 9mm */
-    .a5s-page.bind-right { padding: 10mm 19mm 9mm 9mm; }
+    /* 奇数页（正面 / 右侧页）：左留 17mm 活页打孔边，右留 7mm */
+    .a5s-page.bind-left  { padding: 9mm 7mm 8.5mm 17mm; }
+    /* 偶数页（背面 / 左侧页）：右留 17mm 活页打孔边，左留 7mm */
+    .a5s-page.bind-right { padding: 9mm 17mm 8.5mm 7mm; }
 
     .a5s-page + .a5s-page { border-left: none; }
 
